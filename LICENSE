@@ -1,0 +1,24 @@
+CERN Open Hardware Licence Version 2 - Strong (CERN-OHL-S v2)
+
+Copyright (c) 2026 SCD Solution
+
+This program is free software: you can redistribute it and/or modify
+it under the terms of the CERN Open Hardware Licence as published by
+the CERN; either version 2 of the Licence, or (at your option)
+any later version.
+
+This program is distributed in the hope that it will be useful,
+but WITHOUT ANY WARRANTY; without even the implied warranty of
+MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+CERN Open Hardware Licence for more details.
+
+You should have received a copy of the CERN Open Hardware Licence
+along with this program. If not, see <https://ohwr.org/cern_ohl_s_v2.txt>.
+
+---
+
+ADDITIONAL BRANDING NOTICE:
+The "SCD Solution" name, logo, and associated visual branding assets 
+are NOT open-source. They remain the exclusive intellectual property 
+of the author. Any derivative hardware works or modified distributions 
+MUST remove all original SCD Solution branding prior to production or sale.
