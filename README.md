@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="Logo-21-giu-2026-16_53_07.jpg" alt="SCD Labs Logo" width="300">
+  <img src="Images/Logo-21-giu-2026-16_53_07.jpg" alt="SCD Labs Logo" width="300">
 </p>
 
 # PWR-SIMM800L-IND-v1.0
