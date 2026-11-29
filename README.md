@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="Images/logoScdLabs.png" alt="SCD Labs Logo" width="300"> 
+  <img src="Images/Logo-21-giu-2026-16_53_07.png" alt="SCD Labs Logo" width="300"> 
 </p>
 <p align="center">
   <img src="Images/SIMM800LVreg3.png" alt="" width="300">
