@@ -6,7 +6,7 @@
 <p/>
 
 <p align="center">
-  <h2> PWR-SIMM800L-IND-v1.0</h2>
+  <h1> PWR-SIMM800L-IND-v1.0</h2>
   SIM800L Power Supply Evaluation Board - Hardware Development &amp; Evaluation Kit
 </p>  
 
